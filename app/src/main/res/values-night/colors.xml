@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#10A37F</color>
+    <color name="brand_primary_dark">#34D399</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_container">#1E332C</color>
+    <color name="brand_on_container">#4ADE80</color>
+
+    <color name="bg_canvas">#17181B</color>
+    <color name="card_surface">#212328</color>
+    <color name="card_elevated">#2A2D33</color>
+    <color name="stroke_subtle">#32363E</color>
+    <color name="text_primary">#F2F4F7</color>
+    <color name="text_secondary">#A1A7B3</color>
+
+    <color name="accent_water">#38BDF8</color>
+    <color name="accent_water_solid">#0284C7</color>
+    <color name="accent_water_bg">#1B2D3C</color>
+
+    <color name="accent_ai">#A5B4FC</color>
+    <color name="accent_ai_bg">#25283A</color>
+    <color name="accent_ai_stroke">#3A3F5C</color>
+
+    <color name="status_ok">#22C55E</color>
+    <color name="status_warn">#F59E0B</color>
+    <color name="status_danger">#F87171</color>
+    <color name="ring_track">#2F333B</color>
+</resources>

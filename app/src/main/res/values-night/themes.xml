@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.KaloriHesaplayıcısı" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/brand_on_primary</item>
+        <item name="colorPrimaryContainer">@color/brand_container</item>
+        <item name="colorOnPrimaryContainer">@color/brand_on_container</item>
+        <item name="materialAlertDialogTheme">@style/App.AlertDialog</item>
+        <item name="android:windowBackground">@color/bg_canvas</item>
+        <item name="colorSurface">@color/card_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/stroke_subtle</item>
+        <item name="colorOutlineVariant">@color/stroke_subtle</item>
+
+        <item name="materialCardViewStyle">@style/App.Card</item>
+        <item name="materialButtonStyle">@style/App.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/App.Button.Outlined</item>
+        <item name="textInputStyle">@style/App.TextInput</item>
+    </style>
+
+</resources>
