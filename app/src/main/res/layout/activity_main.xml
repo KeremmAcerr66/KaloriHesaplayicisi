@@ -15,37 +15,21 @@
         android:paddingTop="14dp"
         android:paddingBottom="16dp">
 
-        <LinearLayout
-            android:id="@+id/layoutGreeting"
+        <TextView
+            android:id="@+id/tvWelcome"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginEnd="12dp"
-            android:orientation="vertical"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Merhaba!"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="22sp"
+            android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="@id/layoutTopButtons"
             app:layout_constraintEnd_toStartOf="@id/layoutTopButtons"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="@id/layoutTopButtons">
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="GÜNLÜK TAKİP"
-                android:textColor="@color/brand_primary"
-                android:textSize="11sp"
-                android:textStyle="bold"
-                android:letterSpacing="0.08" />
-
-            <TextView
-                android:id="@+id/tvWelcome"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:ellipsize="end"
-                android:maxLines="1"
-                android:text="Merhaba!"
-                android:textColor="?attr/colorOnSurface"
-                android:textSize="22sp"
-                android:textStyle="bold" />
-        </LinearLayout>
+            app:layout_constraintTop_toTopOf="@id/layoutTopButtons" />
 
         <LinearLayout
             android:id="@+id/layoutTopButtons"
