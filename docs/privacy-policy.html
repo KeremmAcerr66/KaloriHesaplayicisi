@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizlilik Politikası — Kalori Takip</title>
+  <style>
+    :root {
+      --bg: #f4f7f5;
+      --card: #ffffff;
+      --border: #e2eae5;
+      --primary: #059669;
+      --primary-soft: #ecfdf5;
+      --text: #0f1f18;
+      --muted: #5c6f66;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .updated { color: var(--muted); font-size: 13px; margin: 0 0 24px; }
+    h2 { font-size: 18px; margin: 24px 0 8px; color: var(--primary); }
+    p, li { font-size: 15px; color: #24362e; }
+    ul { padding-left: 20px; }
+    a { color: var(--primary); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Kalori Takip • Android</span>
+    <h1>Gizlilik Politikası</h1>
+    <p class="updated">Son güncelleme: 21 Aralık 2026 • Geliştirici: Kerem Acer</p>
+
+    <p>
+      <strong>Kalori Takip</strong> (<code>com.keremacer.kaloritakip</code>) uygulaması kullanıcı gizliliğini korumayı taahhüt eder.
+      Bu sayfa, uygulamayı kullandığınızda hangi verilerin işlendiğini, nasıl korunduğunu ve verilerinizi nasıl silebileceğinizi açıklar.
+    </p>
+
+    <h2>1. Toplanan ve İşlenen Veriler</h2>
+    <ul>
+      <li><strong>Hesap Bilgileri:</strong> Ad, soyad ve e-posta adresi (Firebase Authentication).</li>
+      <li><strong>Profil ve Sağlık/Hedef Bilgileri:</strong> Cinsiyet, yaş, boy, kilo, hedef kilo, aktivite seviyesi ve hesaplanan günlük kalori/su hedefi.</li>
+      <li><strong>Günlük Beslenme ve Su Kayıtları:</strong> Eklediğiniz öğün adları, kalori değerleri, öğün türleri, tarihler ve günlük su tüketimi (Cloud Firestore).</li>
+      <li><strong>Yemek Fotoğrafları:</strong> Çektiğiniz veya galeriden seçtiğiniz yemek fotoğrafları kalıcı olarak yalnızca kendi cihazınızın uygulama klasöründe saklanır; kalıcı bulut depolamaya yüklenmez.</li>
+    </ul>
+
+    <h2>2. Üçüncü Taraf Servisler</h2>
+    <ul>
+      <li><strong>Google Firebase (Authentication, Cloud Firestore, App Check, Analytics):</strong> Güvenli oturum açma, kişisel kayıtların saklanması, kötüye kullanım koruması ve temel uygulama kararlılığı için kullanılır.</li>
+      <li><strong>Firebase AI Logic (Google Gemini):</strong> Yalnızca <em>AI Fotoğraf</em> analizini başlattığınızda, seçtiğiniz fotoğrafın küçültülmüş bir kopyası yemek ve kalori tahmini üretmek amacıyla geçici olarak işlenir.</li>
+      <li><strong>Open Food Facts API:</strong> Barkod tarama özelliği kullanıldığında yalnızca okutulan ürün barkod numarası besin değeri bilgisini getirmek amacıyla sorgulanır.</li>
+    </ul>
+
+    <h2>3. Veri Paylaşımı ve Güvenlik</h2>
+    <p>
+      Tüm veri iletişimi şifreli bağlantılar (HTTPS/TLS) üzerinden gerçekleşir. Kişisel verileriniz üçüncü taraflara satılmaz, kiralanmaz veya reklam hedeflemesi amacıyla paylaşılmaz.
+    </p>
+
+    <h2>4. Sağlık ve Yapay Zeka Bilgilendirmesi</h2>
+    <p>
+      Kalori Takip yalnızca kişisel takip ve genel bilgilendirme amaçlıdır. Günlük kalori hedefleri, barkod verileri ve yapay zeka fotoğraf analizleri yaklaşık tahminlerdir; tıbbi tanı, tedavi veya profesyonel diyetisyen tavsiyesi yerine geçmez.
+    </p>
+
+    <h2>5. Hesap ve Verilerin Silinmesi</h2>
+    <p>
+      Hesabınızı ve ilişkili tüm verilerinizi istediğiniz zaman uygulama içinden
+      <strong>Menü → Ayarlar → Hesabımı Kalıcı Olarak Sil</strong> adımlarını izleyerek anında silebilirsiniz.
+      Ayrıntılar için <a href="./delete-account.html">Hesap Silme Rehberi</a> sayfasını inceleyebilirsiniz.
+    </p>
+
+    <h2>6. İletişim</h2>
+    <p>
+      Gizlilik politikamız veya veri haklarınızla ilgili her türlü talep için bizimle iletişime geçebilirsiniz:
+      <a href="mailto:keremacerr@gmail.com">keremacerr@gmail.com</a>
+    </p>
+
+    <div class="footer">
+      Kalori Takip • <a href="./delete-account.html">Hesap Silme</a> • <a href="https://github.com/KeremmAcerr66/KaloriHesaplayicisi">GitHub</a>
+    </div>
+  </main>
+</body>
+</html>

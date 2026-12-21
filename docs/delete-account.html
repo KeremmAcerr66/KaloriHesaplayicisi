@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hesap ve Veri Silme — Kalori Takip</title>
+  <style>
+    :root {
+      --bg: #f4f7f5;
+      --card: #ffffff;
+      --border: #e2eae5;
+      --primary: #059669;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --text: #0f1f18;
+      --muted: #5c6f66;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--danger-soft);
+      color: var(--danger);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .sub { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+    h2 { font-size: 18px; margin: 24px 0 8px; color: var(--primary); }
+    p, li { font-size: 15px; color: #24362e; }
+    ol, ul { padding-left: 20px; }
+    a { color: var(--primary); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .box {
+      background: #f8faf9;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 16px 0;
+    }
+    .footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Kalori Takip • Hesap Silme</span>
+    <h1>Hesap ve Veri Silme</h1>
+    <p class="sub">Uygulama: Kalori Takip (<code>com.keremacer.kaloritakip</code>) • Geliştirici: Kerem Acer</p>
+
+    <h2>Uygulama İçinden Anında Silme (Önerilen)</h2>
+    <div class="box">
+      <ol>
+        <li><strong>Kalori Takip</strong> uygulamasını açın ve hesabınıza giriş yapın.</li>
+        <li>Sağ üstteki <strong>Menü</strong> butonuna dokunun ve <strong>Ayarlar</strong> ekranına girin.</li>
+        <li><strong>Hesap</strong> bölümünün altındaki <strong>"Hesabımı Kalıcı Olarak Sil"</strong> seçeneğine dokunun.</li>
+        <li>Güvenlik doğrulaması için mevcut şifrenizi girin ve <strong>"Kalıcı Olarak Sil"</strong> butonunu onaylayın.</li>
+      </ol>
+    </div>
+
+    <h2>Silinen Veriler</h2>
+    <p>Onay verdiğiniz anda aşağıdaki tüm veriler kalıcı olarak silinir ve geri getirilemez:</p>
+    <ul>
+      <li>Firebase Authentication oturum hesabınız ve e-posta kaydınız</li>
+      <li>Profil ve hedef bilgileriniz (ad, soyad, yaş, boy, kilo, cinsiyet, kalori/su hedefi)</li>
+      <li>Tüm geçmiş ve güncel öğün kayıtlarınız (<code>meals</code>)</li>
+      <li>Tüm günlük su tüketimi kayıtlarınız (<code>water_logs</code>)</li>
+      <li>Cihazınızdaki uygulama içi yemek fotoğrafları ve AI analiz önbelleği</li>
+    </ul>
+
+    <h2>Uygulamaya Erişiminiz Yoksa (E-posta Talebi)</h2>
+    <p>
+      Uygulamayı sildiyseniz veya giriş yapamıyorsanız, kayıtlı e-posta adresinizden
+      <a href="mailto:keremacerr@gmail.com?subject=Kalori%20Takip%20Hesap%20Silme%20Talebi">keremacerr@gmail.com</a>
+      adresine <strong>"Kalori Takip Hesap Silme Talebi"</strong> konulu bir e-posta gönderebilirsiniz.
+      Kimlik doğrulaması sonrası hesabınız ve tüm verileriniz en geç 7 gün içinde kalıcı olarak silinir.
+    </p>
+
+    <div class="footer">
+      Kalori Takip • <a href="./privacy-policy.html">Gizlilik Politikası</a> • <a href="https://github.com/KeremmAcerr66/KaloriHesaplayicisi">GitHub</a>
+    </div>
+  </main>
+</body>
+</html>

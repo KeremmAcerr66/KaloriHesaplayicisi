@@ -21,3 +21,5 @@ keystore.properties
 .env.*
 *.apk
 *.aab
+app/release/
+app/debug/

@@ -241,5 +241,14 @@
             android:text="Hedefi Hesapla ve Kaydet"
             android:textSize="15sp" />
 
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="Hesaplanan kalori ve süre değerleri genel formüllere dayalı tahminlerdir; tıbbi tanı veya diyetisyen tavsiyesi yerine geçmez."
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="11sp" />
+
     </LinearLayout>
 </ScrollView>

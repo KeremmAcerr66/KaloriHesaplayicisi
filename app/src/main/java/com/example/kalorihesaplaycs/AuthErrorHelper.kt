@@ -27,6 +27,8 @@ object AuthErrorHelper {
                     "Bu hesap devre dışı bırakılmış."
                 "ERROR_TOO_MANY_REQUESTS" ->
                     "Çok fazla deneme yapıldı. Lütfen biraz sonra tekrar deneyin."
+                "ERROR_REQUIRES_RECENT_LOGIN" ->
+                    "Güvenlik için lütfen çıkış yapıp tekrar giriş yaptıktan sonra deneyin."
                 else ->
                     "İşlem gerçekleştirilemedi. Bilgilerinizi kontrol edip tekrar deneyin."
             }

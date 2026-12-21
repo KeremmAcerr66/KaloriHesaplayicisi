@@ -241,6 +241,25 @@ object MealPhotoHelper {
         }
     }
 
+    suspend fun deleteAllUserPhotos(context: Context, uid: String) = withContext(Dispatchers.IO) {
+        thumbnailCache.evictAll()
+        val safeUid = uid.replace(Regex("[^a-zA-Z0-9._-]"), "_")
+        if (safeUid.isNotEmpty()) {
+            val userDir = File(File(context.filesDir, PERMANENT_DIR), safeUid)
+            if (userDir.exists()) {
+                userDir.deleteRecursively()
+            }
+        }
+        val legacyDir = File(context.cacheDir, LEGACY_CACHE_DIR)
+        if (legacyDir.exists()) {
+            legacyDir.deleteRecursively()
+        }
+        val pendingDir = File(context.cacheDir, PENDING_DIR)
+        if (pendingDir.exists()) {
+            pendingDir.deleteRecursively()
+        }
+    }
+
     fun deletePendingFile(file: File?) {
         if (file != null && file.exists()) {
             file.delete()

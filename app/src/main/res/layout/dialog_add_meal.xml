@@ -341,6 +341,14 @@
                         android:text="Yeniden"
                         android:textSize="12sp" />
                 </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Not: Yapay zeka kalori sonuçları tahminidir, tıbbi tavsiye yerine geçmez."
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="11sp" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 

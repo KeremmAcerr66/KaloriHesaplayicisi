@@ -15,7 +15,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.kalorihesaplaycs"
+        applicationId = "com.keremacer.kaloritakip"
         minSdk = 27
         targetSdk = 37
         versionCode = 1
