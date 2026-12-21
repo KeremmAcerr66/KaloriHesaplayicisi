@@ -1,9 +1,12 @@
 package com.example.kalorihesaplaycs
 
+import android.app.Dialog
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
 import android.util.Log
+import android.view.ViewGroup
+import android.view.Window
 import android.widget.ScrollView
 import android.widget.TextView
 import androidx.appcompat.app.AlertDialog
@@ -11,6 +14,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import com.example.kalorihesaplaycs.databinding.ActivitySettingsBinding
 import com.example.kalorihesaplaycs.databinding.DialogDeleteAccountBinding
+import com.example.kalorihesaplaycs.databinding.DialogFeedbackBinding
 import com.google.android.gms.tasks.Task
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.firebase.auth.EmailAuthProvider
@@ -76,6 +80,56 @@ class SettingsActivity : AppCompatActivity() {
         binding.cardGithubLink.setOnClickListener {
             openExternalUrl(GITHUB_PROFILE_URL)
         }
+
+        binding.cardFeedback.setOnClickListener {
+            showFeedbackDialog()
+        }
+    }
+
+    private fun showFeedbackDialog() {
+        val dialog = Dialog(this)
+        dialog.requestWindowFeature(Window.FEATURE_NO_TITLE)
+        val fBinding = DialogFeedbackBinding.inflate(layoutInflater)
+        dialog.setContentView(fBinding.root)
+        dialog.window?.apply {
+            setBackgroundDrawableResource(android.R.color.transparent)
+            val width = (resources.displayMetrics.widthPixels * 0.92).toInt()
+            setLayout(width, ViewGroup.LayoutParams.WRAP_CONTENT)
+        }
+
+        fBinding.btnCloseFeedback.setOnClickListener { dialog.dismiss() }
+
+        fBinding.btnSendFeedback.setOnClickListener {
+            val message = fBinding.etFeedbackMessage.text?.toString()?.trim().orEmpty()
+            if (message.length < 3) {
+                dialog.showAppToast("Lütfen en az birkaç karakter yaz.", ToastType.ERROR)
+                return@setOnClickListener
+            }
+
+            fBinding.btnSendFeedback.isEnabled = false
+            fBinding.btnCloseFeedback.isEnabled = false
+            fBinding.btnSendFeedback.text = "Gönderiliyor..."
+            dialog.setCancelable(false)
+
+            val userEmail = auth.currentUser?.email.orEmpty()
+            lifecycleScope.launch {
+                val (success, infoMsg) = FeedbackSender.sendFeedback(message, userEmail)
+                if (isFinishing || isDestroyed) return@launch
+
+                if (success) {
+                    dialog.dismiss()
+                    showAppToast(infoMsg, ToastType.SUCCESS, 3200L)
+                } else {
+                    fBinding.btnSendFeedback.isEnabled = true
+                    fBinding.btnCloseFeedback.isEnabled = true
+                    fBinding.btnSendFeedback.text = "Gönder"
+                    dialog.setCancelable(true)
+                    dialog.showAppToast(infoMsg, ToastType.ERROR, 3400L)
+                }
+            }
+        }
+
+        dialog.show()
     }
 
     private fun showLegalDocumentDialog(title: String, body: String, webUrl: String?) {

@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     id("com.google.gms.google-services")
@@ -8,6 +10,13 @@ android {
     compileSdk {
         version = release(37)
     }
+
+    val localProperties = Properties()
+    val localPropertiesFile = rootProject.file("local.properties")
+    if (localPropertiesFile.exists()) {
+        localPropertiesFile.inputStream().use { localProperties.load(it) }
+    }
+    val web3FormsAccessKey = localProperties.getProperty("WEB3FORMS_ACCESS_KEY") ?: ""
 
     buildFeatures {
         viewBinding = true
@@ -20,6 +29,7 @@ android {
         targetSdk = 37
         versionCode = 1
         versionName = "1.0"
+        buildConfigField("String", "WEB3FORMS_ACCESS_KEY", "\"$web3FormsAccessKey\"")
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
